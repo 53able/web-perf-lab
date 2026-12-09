@@ -21,7 +21,9 @@ const rec = (m) => {
   if (window.__report) window.__report(r); // harness hook (Playwright exposeFunction); survives page hide
 };
 // durationThreshold 16: observe the 20ms Filter handler (default 40 would yield web-vitals' 8ms placeholder)
-const opts = {reportAllChanges: true, reportSoftNavs: SN, durationThreshold: 16};
+// ?dt=40 reproduces the library default (used only for the article's screenshot of the 8ms placeholder)
+const DT = Number(qs.get('dt') || 16);
+const opts = {reportAllChanges: true, reportSoftNavs: SN, durationThreshold: DT};
 onLCP(rec, opts); onCLS(rec, opts); onINP(rec, opts); onFCP(rec, opts); onTTFB(rec, opts);
 try {
   new PerformanceObserver((l) => l.getEntries().forEach((e) =>
