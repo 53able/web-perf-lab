@@ -1,0 +1,15 @@
+# V3 結果：LoAF の帰属情報
+
+Chrome 159.0.8154.59、各ケース 5 回、スロットリングなし。c2 は `slow.js?a`、c2b は `slow.js?b`（同じ内容、URL 形を揃えた）。
+
+c3 の対照: iframe 内ハンドラが実行された回数 = 5 / 5
+
+| ケース | 回数 | 操作の最大 duration 中央値 (ms) | LoAF が重なった回数 | 帰属情報あり | sourceURL | sourceFunctionName | invoker |
+|---|---|---|---|---|---|---|---|
+| c1 | 5 | 152 | 5 | 5 | https://site-woad-nine-78.vercel.app/v3/same.js | sameOriginHandler | BUTTON#c1.onclick |
+| c2 | 5 | 152 | 5 | 5 | https://xorigin.vercel.app/slow.js?a | (empty) | BUTTON#c2.onclick |
+| c2b | 5 | 152 | 5 | 5 | https://xorigin.vercel.app/slow.js?b | crossOriginHandler | BUTTON#c2b.onclick |
+| c3 | 5 | - | 0 | 0 |  |  |  |
+| c4 | 5 | 72 | 5 | 5 | https://site-woad-nine-78.vercel.app/v3/same.js | splitHandler | BUTTON#c4.onclick |
+| c5 | 5 | 16 | 0 | 0 |  |  |  |
+

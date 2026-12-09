@@ -59,7 +59,7 @@ for (const page of ['static', 'images', 'js-heavy']) for (const v of ['12', '13'
     return `${fmt(q(xs, .5), d)} [${fmt(q(xs, .25), d)}–${fmt(q(xs, .75), d)}]`; });
   md += `| ${page} | ${v} | ${runs.length} | ${cells.join(' | ')} |\n`;
 }
-md += `\n判定：Mann-Whitney U 検定（両側、正規近似、多重比較の補正なし）で p < 0.05 なら「差あり」、それ以外は「差は検出されず（n=10）」。参考として中央値差と IQR も示す。\n\n| ページ | 指標 | 中央値差 (13−12) | 許容幅 (max IQR) | z | p | 判定 |\n|---|---|---|---|---|---|---|\n`;
+md += `\n判定：Mann-Whitney U 検定（両側、正規近似、多重比較の補正なし）で p < 0.05 なら「差あり」、それ以外は「差は検出されず」（n は上表。images は各版30回、他は10回）。参考として中央値差と IQR も示す。\n\n| ページ | 指標 | 中央値差 (13−12) | 許容幅 (max IQR) | z | p | 判定 |\n|---|---|---|---|---|---|---|\n`;
 for (const page of ['static', 'images', 'js-heavy']) for (const [name, , d] of metrics) {
   const a = summary[`${page}|12|${name}`], b = summary[`${page}|13|${name}`];
   if (!a?.length || !b?.length) continue;

@@ -5,7 +5,7 @@ import {mkdirSync, existsSync} from 'node:fs';
 const BASE = process.env.BASE || 'https://site-woad-nine-78.vercel.app';
 const N = Number(process.env.N || 10);
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const PAGES = ['static', 'images', 'js-heavy'];
+const PAGES = (process.env.PAGES || 'static,images,js-heavy').split(',');
 const OUT = 'results/v1/raw';
 mkdirSync(OUT, {recursive: true});
 
