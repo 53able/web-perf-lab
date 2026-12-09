@@ -1,0 +1,5 @@
+{
+  "cleanUrls": false,
+  "rewrites": [{ "source": "/v2/view/:id", "destination": "/v2/index.html" }],
+  "headers": [{ "source": "/(.*)", "headers": [{ "key": "Timing-Allow-Origin", "value": "*" }] }]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+site/.vercel/
+xorigin/.vercel/
+results/v2/smoke-*/
+.DS_Store
+.omc/
+results/evidence/
+results/v2b/err.txt

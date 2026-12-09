@@ -1,0 +1,1640 @@
+{
+ "browser": "159.0.8154.59",
+ "runs": [
+  {
+   "case": "c1",
+   "i": 1,
+   "t0": 3521,
+   "loaf": [
+    {
+     "startTime": 3557.100000023842,
+     "duration": 145.89999997615814,
+     "blockingDuration": 95.5,
+     "renderStart": 3678.2000000476837,
+     "styleAndLayoutStart": 3702.9000000953674,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler",
+       "sourceCharPosition": 220,
+       "duration": 120.10000002384186,
+       "executionStart": 3557.8000000715256,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 892,
+     "startTime": 3557.100000023842,
+     "duration": 152,
+     "processingStart": 3557.5,
+     "processingEnd": 3557.7000000476837,
+     "target": "c1"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 892,
+     "startTime": 3557.2000000476837,
+     "duration": 152,
+     "processingStart": 3557.8000000715256,
+     "processingEnd": 3557.8000000715256,
+     "target": "c1"
+    },
+    {
+     "name": "click",
+     "interactionId": 892,
+     "startTime": 3557.2000000476837,
+     "duration": 152,
+     "processingStart": 3557.8000000715256,
+     "processingEnd": 3677.9000000953674,
+     "target": "c1"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c1",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2",
+   "i": 1,
+   "t0": 1994.5,
+   "loaf": [
+    {
+     "startTime": 2028.5,
+     "duration": 145.40000009536743,
+     "blockingDuration": 95,
+     "renderStart": 2149.600000023842,
+     "styleAndLayoutStart": 2173.9000000953674,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": "",
+       "sourceCharPosition": -1,
+       "duration": 120.10000002384186,
+       "executionStart": 2029.2000000476837,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2433,
+     "startTime": 2028.4000000953674,
+     "duration": 152,
+     "processingStart": 2028.9000000953674,
+     "processingEnd": 2029,
+     "target": "c2"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2433,
+     "startTime": 2028.6000000238419,
+     "duration": 152,
+     "processingStart": 2029.2000000476837,
+     "processingEnd": 2029.2000000476837,
+     "target": "c2"
+    },
+    {
+     "name": "click",
+     "interactionId": 2433,
+     "startTime": 2028.6000000238419,
+     "duration": 152,
+     "processingStart": 2029.2000000476837,
+     "processingEnd": 2149.4000000953674,
+     "target": "c2"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2b",
+   "i": 1,
+   "t0": 1764.2000000476837,
+   "loaf": [
+    {
+     "startTime": 1816,
+     "duration": 147.20000004768372,
+     "blockingDuration": 96.6,
+     "renderStart": 1938,
+     "styleAndLayoutStart": 1963.2000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler",
+       "sourceCharPosition": 342,
+       "duration": 120.30000007152557,
+       "executionStart": 1817.5,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2633,
+     "startTime": 1815.9000000953674,
+     "duration": 152,
+     "processingStart": 1816.8000000715256,
+     "processingEnd": 1817.2000000476837,
+     "target": "c2b"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2633,
+     "startTime": 1816.1000000238419,
+     "duration": 152,
+     "processingStart": 1817.5,
+     "processingEnd": 1817.5,
+     "target": "c2b"
+    },
+    {
+     "name": "click",
+     "interactionId": 2633,
+     "startTime": 1816.1000000238419,
+     "duration": 152,
+     "processingStart": 1817.5,
+     "processingEnd": 1937.8000000715256,
+     "target": "c2b"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2b",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c3",
+   "i": 1,
+   "t0": 2813.6999999284744,
+   "loaf": [],
+   "events": [],
+   "inp": []
+  },
+  {
+   "case": "c4",
+   "i": 1,
+   "t0": 2829.7000000476837,
+   "loaf": [
+    {
+     "startTime": 2867.5,
+     "duration": 67.20000004768372,
+     "blockingDuration": 16.9,
+     "renderStart": 2908.600000023842,
+     "styleAndLayoutStart": 2934.7000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler",
+       "sourceCharPosition": 421,
+       "duration": 40,
+       "executionStart": 2868.3000000715256,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2197,
+     "startTime": 2867.5,
+     "duration": 72,
+     "processingStart": 2867.899999976158,
+     "processingEnd": 2868.100000023842,
+     "target": "c4"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2197,
+     "startTime": 2867.600000023842,
+     "duration": 72,
+     "processingStart": 2868.2000000476837,
+     "processingEnd": 2868.3000000715256,
+     "target": "c4"
+    },
+    {
+     "name": "click",
+     "interactionId": 2197,
+     "startTime": 2867.600000023842,
+     "duration": 72,
+     "processingStart": 2868.3000000715256,
+     "processingEnd": 2908.3000000715256,
+     "target": "c4"
+    }
+   ],
+   "inp": [
+    {
+     "value": 72,
+     "target": "#c4",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c5",
+   "i": 1,
+   "t0": 2916.899999976158,
+   "loaf": [],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 7952,
+     "startTime": 2953.0999999046326,
+     "duration": 16,
+     "processingStart": 2953.5999999046326,
+     "processingEnd": 2953.6999999284744,
+     "target": "c5"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 7952,
+     "startTime": 2953.0999999046326,
+     "duration": 16,
+     "processingStart": 2953.899999976158,
+     "processingEnd": 2953.899999976158,
+     "target": "c5"
+    },
+    {
+     "name": "click",
+     "interactionId": 7952,
+     "startTime": 2953.0999999046326,
+     "duration": 16,
+     "processingStart": 2953.899999976158,
+     "processingEnd": 2954,
+     "target": "c5"
+    }
+   ],
+   "inp": [
+    {
+     "value": 16,
+     "target": "#c5",
+     "loafCount": 0,
+     "scripts": []
+    }
+   ]
+  },
+  {
+   "case": "c1",
+   "i": 2,
+   "t0": 1702.2000000476837,
+   "loaf": [
+    {
+     "startTime": 1748.7999999523163,
+     "duration": 146.30000007152557,
+     "blockingDuration": 96,
+     "renderStart": 1869.8999999761581,
+     "styleAndLayoutStart": 1895.1000000238419,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler",
+       "sourceCharPosition": 220,
+       "duration": 120.10000002384186,
+       "executionStart": 1749.6000000238419,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 8420,
+     "startTime": 1748.7999999523163,
+     "duration": 152,
+     "processingStart": 1749.2999999523163,
+     "processingEnd": 1749.3999999761581,
+     "target": "c1"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 8420,
+     "startTime": 1748.8999999761581,
+     "duration": 152,
+     "processingStart": 1749.5,
+     "processingEnd": 1749.6000000238419,
+     "target": "c1"
+    },
+    {
+     "name": "click",
+     "interactionId": 8420,
+     "startTime": 1748.8999999761581,
+     "duration": 152,
+     "processingStart": 1749.6000000238419,
+     "processingEnd": 1869.7000000476837,
+     "target": "c1"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c1",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2",
+   "i": 2,
+   "t0": 1726.5,
+   "loaf": [
+    {
+     "startTime": 1781.2000000476837,
+     "duration": 148.09999990463257,
+     "blockingDuration": 97.6,
+     "renderStart": 1902.6000000238419,
+     "styleAndLayoutStart": 1929.2999999523163,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": "",
+       "sourceCharPosition": -1,
+       "duration": 120.09999990463257,
+       "executionStart": 1782.2000000476837,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 5303,
+     "startTime": 1781.1000000238419,
+     "duration": 152,
+     "processingStart": 1781.7000000476837,
+     "processingEnd": 1782,
+     "target": "c2"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 5303,
+     "startTime": 1781.2000000476837,
+     "duration": 152,
+     "processingStart": 1782.1000000238419,
+     "processingEnd": 1782.2000000476837,
+     "target": "c2"
+    },
+    {
+     "name": "click",
+     "interactionId": 5303,
+     "startTime": 1781.2000000476837,
+     "duration": 152,
+     "processingStart": 1782.2000000476837,
+     "processingEnd": 1902.2999999523163,
+     "target": "c2"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2b",
+   "i": 2,
+   "t0": 1796.3000000715256,
+   "loaf": [
+    {
+     "startTime": 1829.8000000715256,
+     "duration": 145.89999997615814,
+     "blockingDuration": 95.6,
+     "renderStart": 1950.8000000715256,
+     "styleAndLayoutStart": 1975.7000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler",
+       "sourceCharPosition": 342,
+       "duration": 120.09999990463257,
+       "executionStart": 1830.4000000953674,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 1295,
+     "startTime": 1829.7000000476837,
+     "duration": 152,
+     "processingStart": 1830.1000000238419,
+     "processingEnd": 1830.3000000715256,
+     "target": "c2b"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 1295,
+     "startTime": 1829.8000000715256,
+     "duration": 152,
+     "processingStart": 1830.4000000953674,
+     "processingEnd": 1830.4000000953674,
+     "target": "c2b"
+    },
+    {
+     "name": "click",
+     "interactionId": 1295,
+     "startTime": 1829.8000000715256,
+     "duration": 152,
+     "processingStart": 1830.4000000953674,
+     "processingEnd": 1950.5,
+     "target": "c2b"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2b",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c3",
+   "i": 2,
+   "t0": 1822.7000000476837,
+   "loaf": [],
+   "events": [],
+   "inp": []
+  },
+  {
+   "case": "c4",
+   "i": 2,
+   "t0": 4908.399999976158,
+   "loaf": [
+    {
+     "startTime": 4949.700000047684,
+     "duration": 68.29999995231628,
+     "blockingDuration": 17.2,
+     "renderStart": 4991.5,
+     "styleAndLayoutStart": 5018,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler",
+       "sourceCharPosition": 421,
+       "duration": 40.300000071525574,
+       "executionStart": 4950.899999976158,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 6894,
+     "startTime": 4949.600000023842,
+     "duration": 72,
+     "processingStart": 4950.399999976158,
+     "processingEnd": 4950.700000047684,
+     "target": "c4"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 6894,
+     "startTime": 4949.800000071526,
+     "duration": 72,
+     "processingStart": 4950.899999976158,
+     "processingEnd": 4950.899999976158,
+     "target": "c4"
+    },
+    {
+     "name": "click",
+     "interactionId": 6894,
+     "startTime": 4949.800000071526,
+     "duration": 72,
+     "processingStart": 4950.899999976158,
+     "processingEnd": 4991.200000047684,
+     "target": "c4"
+    }
+   ],
+   "inp": [
+    {
+     "value": 72,
+     "target": "#c4",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c5",
+   "i": 2,
+   "t0": 2840.399999976158,
+   "loaf": [],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 4472,
+     "startTime": 2891.399999976158,
+     "duration": 16,
+     "processingStart": 2892,
+     "processingEnd": 2892.100000023842,
+     "target": "c5"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 4472,
+     "startTime": 2891.5,
+     "duration": 16,
+     "processingStart": 2892.2999999523163,
+     "processingEnd": 2892.399999976158,
+     "target": "c5"
+    },
+    {
+     "name": "click",
+     "interactionId": 4472,
+     "startTime": 2891.5,
+     "duration": 16,
+     "processingStart": 2892.399999976158,
+     "processingEnd": 2892.399999976158,
+     "target": "c5"
+    }
+   ],
+   "inp": [
+    {
+     "value": 16,
+     "target": "#c5",
+     "loafCount": 0,
+     "scripts": []
+    }
+   ]
+  },
+  {
+   "case": "c1",
+   "i": 3,
+   "t0": 1716.2999999523163,
+   "loaf": [
+    {
+     "startTime": 1750.1999999284744,
+     "duration": 146.20000004768372,
+     "blockingDuration": 95.8,
+     "renderStart": 1871.1000000238419,
+     "styleAndLayoutStart": 1896.2999999523163,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler",
+       "sourceCharPosition": 220,
+       "duration": 120,
+       "executionStart": 1750.7999999523163,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2163,
+     "startTime": 1750.1000000238419,
+     "duration": 152,
+     "processingStart": 1750.6000000238419,
+     "processingEnd": 1750.6999999284744,
+     "target": "c1"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2163,
+     "startTime": 1750.1000000238419,
+     "duration": 152,
+     "processingStart": 1750.7999999523163,
+     "processingEnd": 1750.7999999523163,
+     "target": "c1"
+    },
+    {
+     "name": "click",
+     "interactionId": 2163,
+     "startTime": 1750.1000000238419,
+     "duration": 152,
+     "processingStart": 1750.7999999523163,
+     "processingEnd": 1870.7999999523163,
+     "target": "c1"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c1",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2",
+   "i": 3,
+   "t0": 1752.7000000476837,
+   "loaf": [
+    {
+     "startTime": 1792,
+     "duration": 145.89999997615814,
+     "blockingDuration": 95.5,
+     "renderStart": 1913.1000000238419,
+     "styleAndLayoutStart": 1937.8999999761581,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": "",
+       "sourceCharPosition": -1,
+       "duration": 120.10000002384186,
+       "executionStart": 1792.7999999523163,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 551,
+     "startTime": 1792,
+     "duration": 152,
+     "processingStart": 1792.5,
+     "processingEnd": 1792.6000000238419,
+     "target": "c2"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 551,
+     "startTime": 1792.1000000238419,
+     "duration": 144,
+     "processingStart": 1792.7999999523163,
+     "processingEnd": 1792.7999999523163,
+     "target": "c2"
+    },
+    {
+     "name": "click",
+     "interactionId": 551,
+     "startTime": 1792.1000000238419,
+     "duration": 144,
+     "processingStart": 1792.7999999523163,
+     "processingEnd": 1912.8999999761581,
+     "target": "c2"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2b",
+   "i": 3,
+   "t0": 1859.7000000476837,
+   "loaf": [
+    {
+     "startTime": 1901.3999999761581,
+     "duration": 145.90000009536743,
+     "blockingDuration": 95.5,
+     "renderStart": 2022.5,
+     "styleAndLayoutStart": 2047.2000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler",
+       "sourceCharPosition": 342,
+       "duration": 120.10000002384186,
+       "executionStart": 1902.1000000238419,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2788,
+     "startTime": 1901.3999999761581,
+     "duration": 152,
+     "processingStart": 1901.8999999761581,
+     "processingEnd": 1902,
+     "target": "c2b"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2788,
+     "startTime": 1901.5,
+     "duration": 152,
+     "processingStart": 1902.1000000238419,
+     "processingEnd": 1902.1000000238419,
+     "target": "c2b"
+    },
+    {
+     "name": "click",
+     "interactionId": 2788,
+     "startTime": 1901.5,
+     "duration": 152,
+     "processingStart": 1902.1000000238419,
+     "processingEnd": 2022.2000000476837,
+     "target": "c2b"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2b",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c3",
+   "i": 3,
+   "t0": 1716.6999999284744,
+   "loaf": [],
+   "events": [],
+   "inp": []
+  },
+  {
+   "case": "c4",
+   "i": 3,
+   "t0": 2917.7000000476837,
+   "loaf": [
+    {
+     "startTime": 2955.2999999523163,
+     "duration": 67.20000004768372,
+     "blockingDuration": 16.9,
+     "renderStart": 2996.399999976158,
+     "styleAndLayoutStart": 3022.5,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler",
+       "sourceCharPosition": 421,
+       "duration": 40.10000002384186,
+       "executionStart": 2956.100000023842,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 4774,
+     "startTime": 2955.2999999523163,
+     "duration": 72,
+     "processingStart": 2955.7999999523163,
+     "processingEnd": 2956,
+     "target": "c4"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 4774,
+     "startTime": 2955.399999976158,
+     "duration": 72,
+     "processingStart": 2956,
+     "processingEnd": 2956,
+     "target": "c4"
+    },
+    {
+     "name": "click",
+     "interactionId": 4774,
+     "startTime": 2955.399999976158,
+     "duration": 72,
+     "processingStart": 2956,
+     "processingEnd": 2996.2000000476837,
+     "target": "c4"
+    }
+   ],
+   "inp": [
+    {
+     "value": 72,
+     "target": "#c4",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c5",
+   "i": 3,
+   "t0": 2821.5,
+   "loaf": [],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 2168,
+     "startTime": 2856.8000000715256,
+     "duration": 16,
+     "processingStart": 2857.100000023842,
+     "processingEnd": 2857.3000000715256,
+     "target": "c5"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 2168,
+     "startTime": 2856.8000000715256,
+     "duration": 16,
+     "processingStart": 2857.4000000953674,
+     "processingEnd": 2857.5,
+     "target": "c5"
+    },
+    {
+     "name": "click",
+     "interactionId": 2168,
+     "startTime": 2856.8000000715256,
+     "duration": 16,
+     "processingStart": 2857.5,
+     "processingEnd": 2857.5,
+     "target": "c5"
+    }
+   ],
+   "inp": [
+    {
+     "value": 16,
+     "target": "#c5",
+     "loafCount": 0,
+     "scripts": []
+    }
+   ]
+  },
+  {
+   "case": "c1",
+   "i": 4,
+   "t0": 1847.7999999523163,
+   "loaf": [
+    {
+     "startTime": 1886.7999999523163,
+     "duration": 147.40000009536743,
+     "blockingDuration": 97.1,
+     "renderStart": 2008,
+     "styleAndLayoutStart": 2034.2000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler",
+       "sourceCharPosition": 220,
+       "duration": 120.09999990463257,
+       "executionStart": 1887.7000000476837,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 5243,
+     "startTime": 1886.7000000476837,
+     "duration": 152,
+     "processingStart": 1887.2999999523163,
+     "processingEnd": 1887.5,
+     "target": "c1"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 5243,
+     "startTime": 1886.7999999523163,
+     "duration": 152,
+     "processingStart": 1887.6000000238419,
+     "processingEnd": 1887.7000000476837,
+     "target": "c1"
+    },
+    {
+     "name": "click",
+     "interactionId": 5243,
+     "startTime": 1886.7999999523163,
+     "duration": 152,
+     "processingStart": 1887.7000000476837,
+     "processingEnd": 2007.7999999523163,
+     "target": "c1"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c1",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2",
+   "i": 4,
+   "t0": 1867.7999999523163,
+   "loaf": [
+    {
+     "startTime": 1913.2999999523163,
+     "duration": 149.39999997615814,
+     "blockingDuration": 99,
+     "renderStart": 2034.2999999523163,
+     "styleAndLayoutStart": 2062.6999999284744,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": "",
+       "sourceCharPosition": -1,
+       "duration": 120,
+       "executionStart": 1914,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 769,
+     "startTime": 1913.1999999284744,
+     "duration": 152,
+     "processingStart": 1913.6999999284744,
+     "processingEnd": 1913.8999999761581,
+     "target": "c2"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 769,
+     "startTime": 1913.3999999761581,
+     "duration": 152,
+     "processingStart": 1914,
+     "processingEnd": 1914,
+     "target": "c2"
+    },
+    {
+     "name": "click",
+     "interactionId": 769,
+     "startTime": 1913.3999999761581,
+     "duration": 152,
+     "processingStart": 1914,
+     "processingEnd": 2034,
+     "target": "c2"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2b",
+   "i": 4,
+   "t0": 2859.8000000715256,
+   "loaf": [
+    {
+     "startTime": 2904,
+     "duration": 148.20000004768372,
+     "blockingDuration": 97.9,
+     "renderStart": 3025,
+     "styleAndLayoutStart": 3052.2000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler",
+       "sourceCharPosition": 342,
+       "duration": 120,
+       "executionStart": 2904.7000000476837,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 5384,
+     "startTime": 2904,
+     "duration": 152,
+     "processingStart": 2904.4000000953674,
+     "processingEnd": 2904.5,
+     "target": "c2b"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 5384,
+     "startTime": 2904.100000023842,
+     "duration": 152,
+     "processingStart": 2904.7000000476837,
+     "processingEnd": 2904.7000000476837,
+     "target": "c2b"
+    },
+    {
+     "name": "click",
+     "interactionId": 5384,
+     "startTime": 2904.100000023842,
+     "duration": 152,
+     "processingStart": 2904.7000000476837,
+     "processingEnd": 3024.7000000476837,
+     "target": "c2b"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2b",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c3",
+   "i": 4,
+   "t0": 2766.2999999523163,
+   "loaf": [],
+   "events": [],
+   "inp": []
+  },
+  {
+   "case": "c4",
+   "i": 4,
+   "t0": 2729.7000000476837,
+   "loaf": [
+    {
+     "startTime": 2767.8000000715256,
+     "duration": 68.19999992847443,
+     "blockingDuration": 17.4,
+     "renderStart": 2808.9000000953674,
+     "styleAndLayoutStart": 2836,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler",
+       "sourceCharPosition": 421,
+       "duration": 40.10000002384186,
+       "executionStart": 2768.600000023842,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 6295,
+     "startTime": 2767.7000000476837,
+     "duration": 72,
+     "processingStart": 2768.3000000715256,
+     "processingEnd": 2768.4000000953674,
+     "target": "c4"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 6295,
+     "startTime": 2767.8000000715256,
+     "duration": 72,
+     "processingStart": 2768.600000023842,
+     "processingEnd": 2768.600000023842,
+     "target": "c4"
+    },
+    {
+     "name": "click",
+     "interactionId": 6295,
+     "startTime": 2767.8000000715256,
+     "duration": 72,
+     "processingStart": 2768.600000023842,
+     "processingEnd": 2808.7000000476837,
+     "target": "c4"
+    }
+   ],
+   "inp": [
+    {
+     "value": 72,
+     "target": "#c4",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c5",
+   "i": 4,
+   "t0": 3787.2000000476837,
+   "loaf": [],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 3107,
+     "startTime": 3826.9000000953674,
+     "duration": 16,
+     "processingStart": 3827.5,
+     "processingEnd": 3827.7000000476837,
+     "target": "c5"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 3107,
+     "startTime": 3827,
+     "duration": 16,
+     "processingStart": 3827.8000000715256,
+     "processingEnd": 3827.8000000715256,
+     "target": "c5"
+    },
+    {
+     "name": "click",
+     "interactionId": 3107,
+     "startTime": 3827,
+     "duration": 16,
+     "processingStart": 3827.8000000715256,
+     "processingEnd": 3827.9000000953674,
+     "target": "c5"
+    }
+   ],
+   "inp": [
+    {
+     "value": 16,
+     "target": "#c5",
+     "loafCount": 0,
+     "scripts": []
+    }
+   ]
+  },
+  {
+   "case": "c1",
+   "i": 5,
+   "t0": 1728,
+   "loaf": [
+    {
+     "startTime": 1772.5,
+     "duration": 149.20000004768372,
+     "blockingDuration": 98.4,
+     "renderStart": 1894.3999999761581,
+     "styleAndLayoutStart": 1921.7000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler",
+       "sourceCharPosition": 220,
+       "duration": 120.10000002384186,
+       "executionStart": 1773.8999999761581,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 3212,
+     "startTime": 1772.5,
+     "duration": 152,
+     "processingStart": 1773.2999999523163,
+     "processingEnd": 1773.6000000238419,
+     "target": "c1"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 3212,
+     "startTime": 1772.6000000238419,
+     "duration": 152,
+     "processingStart": 1773.8999999761581,
+     "processingEnd": 1773.8999999761581,
+     "target": "c1"
+    },
+    {
+     "name": "click",
+     "interactionId": 3212,
+     "startTime": 1772.6000000238419,
+     "duration": 152,
+     "processingStart": 1773.8999999761581,
+     "processingEnd": 1894,
+     "target": "c1"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c1",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c1.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "sameOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2",
+   "i": 5,
+   "t0": 1784.9000000953674,
+   "loaf": [
+    {
+     "startTime": 1815.4000000953674,
+     "duration": 148,
+     "blockingDuration": 97.7,
+     "renderStart": 1936.5,
+     "styleAndLayoutStart": 1963.4000000953674,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": "",
+       "sourceCharPosition": -1,
+       "duration": 120.10000002384186,
+       "executionStart": 1816.1000000238419,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 954,
+     "startTime": 1815.4000000953674,
+     "duration": 152,
+     "processingStart": 1815.8000000715256,
+     "processingEnd": 1816,
+     "target": "c2"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 954,
+     "startTime": 1815.4000000953674,
+     "duration": 152,
+     "processingStart": 1816.1000000238419,
+     "processingEnd": 1816.1000000238419,
+     "target": "c2"
+    },
+    {
+     "name": "click",
+     "interactionId": 954,
+     "startTime": 1815.4000000953674,
+     "duration": 152,
+     "processingStart": 1816.1000000238419,
+     "processingEnd": 1936.2000000476837,
+     "target": "c2"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js",
+       "sourceFunctionName": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c2b",
+   "i": 5,
+   "t0": 1826.3999999761581,
+   "loaf": [
+    {
+     "startTime": 1858.1000000238419,
+     "duration": 147.60000002384186,
+     "blockingDuration": 97.3,
+     "renderStart": 1979.2000000476837,
+     "styleAndLayoutStart": 2005.7000000476837,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler",
+       "sourceCharPosition": 342,
+       "duration": 120.10000002384186,
+       "executionStart": 1858.7999999523163,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 8165,
+     "startTime": 1858,
+     "duration": 152,
+     "processingStart": 1858.5,
+     "processingEnd": 1858.7000000476837,
+     "target": "c2b"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 8165,
+     "startTime": 1858.1000000238419,
+     "duration": 152,
+     "processingStart": 1858.7999999523163,
+     "processingEnd": 1858.7999999523163,
+     "target": "c2b"
+    },
+    {
+     "name": "click",
+     "interactionId": 8165,
+     "startTime": 1858.1000000238419,
+     "duration": 152,
+     "processingStart": 1858.7999999523163,
+     "processingEnd": 1978.8999999761581,
+     "target": "c2b"
+    }
+   ],
+   "inp": [
+    {
+     "value": 152,
+     "target": "#c2b",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c2b.onclick",
+       "sourceURL": "https://xorigin.vercel.app/slow.js?b",
+       "sourceFunctionName": "crossOriginHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c3",
+   "i": 5,
+   "t0": 1725.8999999761581,
+   "loaf": [],
+   "events": [],
+   "inp": []
+  },
+  {
+   "case": "c4",
+   "i": 5,
+   "t0": 1729.7999999523163,
+   "loaf": [
+    {
+     "startTime": 1765.5,
+     "duration": 66.89999997615814,
+     "blockingDuration": 16.6,
+     "renderStart": 1806.5999999046326,
+     "styleAndLayoutStart": 1832.3999999761581,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "invokerType": "event-listener",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler",
+       "sourceCharPosition": 421,
+       "duration": 40.200000047683716,
+       "executionStart": 1766.1999999284744,
+       "windowAttribution": "self"
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 7376,
+     "startTime": 1765.5,
+     "duration": 72,
+     "processingStart": 1765.7999999523163,
+     "processingEnd": 1766,
+     "target": "c4"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 7376,
+     "startTime": 1765.5,
+     "duration": 72,
+     "processingStart": 1766.0999999046326,
+     "processingEnd": 1766.1999999284744,
+     "target": "c4"
+    },
+    {
+     "name": "click",
+     "interactionId": 7376,
+     "startTime": 1765.5,
+     "duration": 72,
+     "processingStart": 1766.1999999284744,
+     "processingEnd": 1806.3999999761581,
+     "target": "c4"
+    }
+   ],
+   "inp": [
+    {
+     "value": 72,
+     "target": "#c4",
+     "loafCount": 1,
+     "scripts": [
+      {
+       "invoker": "BUTTON#c4.onclick",
+       "sourceURL": "https://site-woad-nine-78.vercel.app/v3/same.js",
+       "sourceFunctionName": "splitHandler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "case": "c5",
+   "i": 5,
+   "t0": 1746.8999999761581,
+   "loaf": [],
+   "events": [
+    {
+     "name": "pointerdown",
+     "interactionId": 723,
+     "startTime": 1781.6999999284744,
+     "duration": 16,
+     "processingStart": 1782.0999999046326,
+     "processingEnd": 1782.1999999284744,
+     "target": "c5"
+    },
+    {
+     "name": "pointerup",
+     "interactionId": 723,
+     "startTime": 1781.6999999284744,
+     "duration": 16,
+     "processingStart": 1782.3999999761581,
+     "processingEnd": 1782.3999999761581,
+     "target": "c5"
+    },
+    {
+     "name": "click",
+     "interactionId": 723,
+     "startTime": 1781.6999999284744,
+     "duration": 16,
+     "processingStart": 1782.3999999761581,
+     "processingEnd": 1782.3999999761581,
+     "target": "c5"
+    }
+   ],
+   "inp": [
+    {
+     "value": 16,
+     "target": "#c5",
+     "loafCount": 0,
+     "scripts": []
+    }
+   ]
+  }
+ ]
+}

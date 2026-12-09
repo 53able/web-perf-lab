@@ -1,0 +1,28 @@
+=== LH12 images: lhci assert modern-image-formats / uses-responsive-images (minScore 0.9)
+Checking assertions against 1 URL(s), 1 total run(s)
+2 result(s) for [1mhttps://site-woad-nine-78.vercel.app/v1/images.html[0m :
+  [31m✘[0m  [1mmodern-image-formats[0m failure for [1mminScore[0m assertion
+       Serve images in next-gen formats
+       https://developer.chrome.com/docs/lighthouse/performance/uses-webp-images/
+        expected: >=[32m0.9[0m
+           found: [31m0[0m
+      [2mall values: 0[0m
+  [31m✘[0m  [1muses-responsive-images[0m failure for [1mminScore[0m assertion
+       Properly size images
+       https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/
+        expected: >=[32m0.9[0m
+exit=
+=== LH13 images: lhci assert modern-image-formats / uses-responsive-images (minScore 0.9)
+Audit "modern-image-formats" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+Audit "modern-image-formats" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+Audit "uses-responsive-images" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+Audit "uses-responsive-images" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+Checking assertions against 1 URL(s), 1 total run(s)
+1 result(s) for [1mhttps://site-woad-nine-78.vercel.app/v1/images.html[0m :
+  [31m✘[0m  [1mimage-delivery-insight[0m failure for [1mminScore[0m assertion
+       Improve image delivery
+       https://developer.chrome.com/docs/performance/insights/image-delivery
+        expected: >=[32m0.9[0m
+           found: [31m0[0m
+      [2mall values: 0[0m
+exit=

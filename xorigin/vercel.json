@@ -1,0 +1,3 @@
+{ "headers": [{ "source": "/(.*)", "headers": [
+  { "key": "Access-Control-Allow-Origin", "value": "*" },
+  { "key": "Timing-Allow-Origin", "value": "*" } ] }] }

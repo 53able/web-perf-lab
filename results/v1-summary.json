@@ -1,0 +1,94 @@
+{
+  "removed": [
+    "critical-request-chains",
+    "dom-size",
+    "duplicated-javascript",
+    "efficient-animated-content",
+    "first-meaningful-paint",
+    "font-display",
+    "largest-contentful-paint-element",
+    "lcp-lazy-loaded",
+    "legacy-javascript",
+    "modern-image-formats",
+    "no-document-write",
+    "offscreen-images",
+    "prioritize-lcp-image",
+    "render-blocking-resources",
+    "third-party-facades",
+    "third-party-summary",
+    "uses-http2",
+    "uses-long-cache-ttl",
+    "uses-optimized-images",
+    "uses-passive-event-listeners",
+    "uses-rel-preconnect",
+    "uses-responsive-images",
+    "uses-text-compression",
+    "viewport"
+  ],
+  "added": [],
+  "replacedBy": {
+    "uses-long-cache-ttl": [
+      "cache-insight"
+    ],
+    "layout-shifts": [
+      "cls-culprits-insight"
+    ],
+    "redirects": [
+      "document-latency-insight"
+    ],
+    "server-response-time": [
+      "document-latency-insight"
+    ],
+    "uses-text-compression": [
+      "document-latency-insight"
+    ],
+    "dom-size": [
+      "dom-size-insight"
+    ],
+    "duplicated-javascript": [
+      "duplicated-javascript-insight"
+    ],
+    "font-display": [
+      "font-display-insight"
+    ],
+    "modern-image-formats": [
+      "image-delivery-insight"
+    ],
+    "uses-optimized-images": [
+      "image-delivery-insight"
+    ],
+    "efficient-animated-content": [
+      "image-delivery-insight"
+    ],
+    "uses-responsive-images": [
+      "image-delivery-insight"
+    ],
+    "work-during-interaction": [
+      "inp-breakdown-insight"
+    ],
+    "largest-contentful-paint-element": [
+      "lcp-breakdown-insight"
+    ],
+    "prioritize-lcp-image": [
+      "lcp-discovery-insight"
+    ],
+    "lcp-lazy-loaded": [
+      "lcp-discovery-insight"
+    ],
+    "critical-request-chains": [
+      "network-dependency-tree-insight"
+    ],
+    "uses-rel-preconnect": [
+      "network-dependency-tree-insight"
+    ],
+    "render-blocking-resources": [
+      "render-blocking-insight"
+    ],
+    "third-party-summary": [
+      "third-parties-insight"
+    ],
+    "viewport": [
+      "viewport-insight"
+    ]
+  }
+}

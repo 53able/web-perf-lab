@@ -1,0 +1,16 @@
+{
+  "name": "web-perf-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "v1": "node harness/v1/run.mjs && node harness/v1/analyze.mjs",
+    "v2": "node harness/v2/run.mjs && node harness/v2/analyze.mjs",
+    "v3": "node harness/v3/run.mjs"
+  },
+  "devDependencies": {
+    "lh12": "npm:lighthouse@12.8.2",
+    "lh13": "npm:lighthouse@13.7.0",
+    "@lhci/cli": "0.16.1",
+    "playwright": "1.65.2"
+  }
+}

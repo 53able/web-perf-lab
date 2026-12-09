@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>xorigin frame</title></head>
+<body><button id="inframe">Slow button in cross-origin iframe</button>
+<script>
+function busy(ms){var t=performance.now();while(performance.now()-t<ms){}}
+document.getElementById('inframe').addEventListener('click',function iframeHandler(){busy(120);this.textContent='done';});
+</script></body></html>

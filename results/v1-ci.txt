@@ -1,0 +1,35 @@
+=== LH12 static: lhci assert (lighthouserc.json) ===
+exit=0
+=== LH12 images: lhci assert (lighthouserc.images.json) ===
+exit=1
+           found: 0
+  ✘  modern-image-formats failure for minScore assertion
+  ✘  uses-responsive-images failure for minScore assertion
+=== LH12 static: custom gate [direct] on uses-text-compression ===
+exit=0
+PASS score=1
+=== LH12 static: custom gate [optional-gte] on uses-text-compression ===
+exit=0
+PASS score=1
+=== LH12 static: custom gate [optional-lt] on uses-text-compression ===
+exit=0
+PASS score=1
+=== LH13 static: lhci assert (lighthouserc.json) ===
+exit=0
+Audit "render-blocking-resources" was replaced by "render-blocking-insight" and will be removed in a future version of LHCI.
+Audit "uses-text-compression" was replaced by "document-latency-insight" and will be removed in a future version of LHCI.
+=== LH13 images: lhci assert (lighthouserc.images.json) ===
+exit=1
+           found: 0
+  ✘  image-delivery-insight failure for minScore assertion
+Audit "modern-image-formats" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+Audit "uses-responsive-images" was replaced by "image-delivery-insight" and will be removed in a future version of LHCI.
+=== LH13 static: custom gate [direct] on uses-text-compression ===
+exit=1
+TypeError: Cannot read properties of undefined (reading 'score')
+=== LH13 static: custom gate [optional-gte] on uses-text-compression ===
+exit=1
+FAIL score=undefined
+=== LH13 static: custom gate [optional-lt] on uses-text-compression ===
+exit=0
+PASS score=undefined
