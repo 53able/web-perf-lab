@@ -8,7 +8,7 @@ SELECT IF(navigation_types_sn_soft_navigate IS NULL, 'share NULL', 'share = 0') 
   ROUND(AVG(navigation_types_navigate),3) avg_nav_share_classic,
   ROUND(AVG(navigation_types_sn_navigate),3) avg_nav_share_sn
 FROM `chrome-ux-report.materialized.device_summary`
-WHERE yyyymm = 202611 AND device = 'phone'
+WHERE yyyymm = @yyyymm AND device = @device
   AND p75_lcp IS NOT NULL AND p75_lcp_sn IS NOT NULL AND p75_cls IS NOT NULL AND p75_cls_sn IS NOT NULL
   AND p75_inp IS NOT NULL AND p75_inp_sn IS NOT NULL
   AND (navigation_types_sn_soft_navigate IS NULL OR navigation_types_sn_soft_navigate = 0)

@@ -7,6 +7,21 @@ const files = readdirSync(RAW).filter((f) => f.endsWith('.json'));
 const load = (f) => JSON.parse(readFileSync(`${RAW}/${f}`, 'utf8'));
 const q = (arr, p) => { const s = [...arr].sort((a, b) => a - b); const i = (s.length - 1) * p; const lo = Math.floor(i);
   return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo); };
+// Mann-Whitney U (two-sided, normal approximation with tie correction). Returns {z, p}.
+function mannWhitney(a, b) {
+  const all = [...a.map((v) => ({v, g: 0})), ...b.map((v) => ({v, g: 1}))].sort((x, y) => x.v - y.v);
+  const ranks = new Array(all.length); let tie = 0;
+  for (let i = 0; i < all.length;) { let j = i; while (j + 1 < all.length && all[j + 1].v === all[i].v) j++;
+    const r = (i + j) / 2 + 1; for (let k = i; k <= j; k++) ranks[k] = r; const t = j - i + 1; tie += t ** 3 - t; i = j + 1; }
+  const n1 = a.length, n2 = b.length, N = n1 + n2;
+  const R1 = all.reduce((s, x, i) => s + (x.g === 0 ? ranks[i] : 0), 0);
+  const U = R1 - n1 * (n1 + 1) / 2, mu = n1 * n2 / 2;
+  const sigma = Math.sqrt(n1 * n2 / 12 * ((N + 1) - tie / (N * (N - 1))));
+  if (sigma === 0) return {z: 0, p: 1};
+  const z = (U - mu) / sigma;
+  const erf = (x) => { const t = 1 / (1 + 0.3275911 * Math.abs(x)); const y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x); return x >= 0 ? y : -y; };
+  return {z, p: 1 - erf(Math.abs(z) / Math.SQRT2)};
+}
 const fmt = (x, d = 0) => Number.isFinite(x) ? x.toFixed(d) : '-';
 
 const byKey = {};
@@ -44,12 +59,13 @@ for (const page of ['static', 'images', 'js-heavy']) for (const v of ['12', '13'
     return `${fmt(q(xs, .5), d)} [${fmt(q(xs, .25), d)}–${fmt(q(xs, .75), d)}]`; });
   md += `| ${page} | ${v} | ${runs.length} | ${cells.join(' | ')} |\n`;
 }
-md += `\n判定基準：13 と 12 の中央値の差が、各版の四分位範囲の大きい方に収まれば「差なし」。\n\n| ページ | 指標 | 中央値差 (13−12) | 許容幅 (max IQR) | 判定 |\n|---|---|---|---|---|\n`;
+md += `\n判定：Mann-Whitney U 検定（両側、正規近似、多重比較の補正なし）で p < 0.05 なら「差あり」、それ以外は「差は検出されず（n=10）」。参考として中央値差と IQR も示す。\n\n| ページ | 指標 | 中央値差 (13−12) | 許容幅 (max IQR) | z | p | 判定 |\n|---|---|---|---|---|---|---|\n`;
 for (const page of ['static', 'images', 'js-heavy']) for (const [name, , d] of metrics) {
   const a = summary[`${page}|12|${name}`], b = summary[`${page}|13|${name}`];
   if (!a?.length || !b?.length) continue;
   const diff = q(b, .5) - q(a, .5); const tol = Math.max(q(a, .75) - q(a, .25), q(b, .75) - q(b, .25));
-  md += `| ${page} | ${name} | ${fmt(diff, d)} | ${fmt(tol, d)} | ${Math.abs(diff) <= tol ? '差なし' : '**差あり**'} |\n`;
+  const t = mannWhitney(a, b);
+  md += `| ${page} | ${name} | ${fmt(diff, d)} | ${fmt(tol, d)} | ${fmt(t.z, 2)} | ${fmt(t.p, 3)} | ${t.p < 0.05 ? '**差あり**' : '差は検出されず'} |\n`;
 }
 md += `\n## 監査 ID の差分（static ページの JSON で比較）\n\n- 12 の監査数: ${ids12.size} / 13 の監査数: ${ids13.size}\n- 13 で消えた ID: ${removed.length} 件\n- 13 で増えた ID: ${added.length} 件\n\n`;
 md += `### 消えた ID と後継（LH13 ソースの replacesAudits から機械的に抽出）\n\n| 消えた ID | 後継 insight |\n|---|---|\n`;

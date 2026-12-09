@@ -1,11 +1,12 @@
 -- V2(b): CrUX classic vs soft-nav-inclusive (_sn) p75, by share of soft navigations.
--- Source: chrome-ux-report.materialized.device_summary, yyyymm=202611, phone.
+-- Source: chrome-ux-report.materialized.device_summary. Parameters: @yyyymm (INT64), @device (STRING).
+-- bq query --use_legacy_sql=false --parameter=yyyymm:INT64:202611 --parameter=device:STRING:phone < crux.sql
 WITH base AS (
   SELECT origin, rank,
     navigation_types_sn_soft_navigate AS sn_share,
     p75_lcp, p75_lcp_sn, p75_inp, p75_inp_sn, p75_cls, p75_cls_sn
   FROM `chrome-ux-report.materialized.device_summary`
-  WHERE yyyymm = 202611 AND device = 'phone'
+  WHERE yyyymm = @yyyymm AND device = @device
     AND p75_lcp IS NOT NULL AND p75_lcp_sn IS NOT NULL
     AND p75_cls IS NOT NULL AND p75_cls_sn IS NOT NULL
     AND p75_inp IS NOT NULL AND p75_inp_sn IS NOT NULL

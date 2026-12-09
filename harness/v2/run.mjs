@@ -6,13 +6,14 @@ import {mkdirSync, writeFileSync, existsSync} from 'node:fs';
 const BASE = process.env.BASE || 'https://site-woad-nine-78.vercel.app';
 const N = Number(process.env.N || 20);
 const PATTERNS = (process.env.PATTERNS || 'P1,P2,P3,P4').split(',');
-const OUT = 'results/v2/raw';
+const OUT = process.env.OUT || 'results/v2/raw2';
 mkdirSync(OUT, {recursive: true});
 
 const browser = await chromium.launch({channel: 'chrome', headless: true});
 console.log('browser', browser.version());
 
 async function once(pattern, sn, i) {
+  await fetch(`${BASE}/v2/?p=${pattern}&sn=${sn}`).catch(() => {}); // warm the CDN edge (does not warm the browser connection)
   const ctx = await browser.newContext({viewport: {width: 412, height: 823}});
   const page = await ctx.newPage();
   const cdp = await ctx.newCDPSession(page);
@@ -37,13 +38,19 @@ async function once(pattern, sn, i) {
   // terminator soft nav (back to view 1) so that view 5's INP is finalized; excluded in analysis
   await page.click('nav a[href="/v2/view/1"]');
   await page.waitForSelector('main[data-ready="1"]', {timeout: 30000});
+  await page.waitForTimeout(800);
+  await page.click('#filter'); // an observed event after the terminator helps flush view 5's INP
   await page.waitForTimeout(1000);
-  const data = await page.evaluate(() => ({softnavs: window.__softnavs,
+  const data = await page.evaluate(() => ({inPage: window.__wv, softnavs: window.__softnavs,
     softnavSupported: window.__softnavSupported !== false, ua: navigator.userAgent}));
   // leave the page so web-vitals flushes final values on visibilitychange/pagehide
   await page.goto('about:blank');
   await page.waitForTimeout(300);
-  data.wv = reported;
+  // merge: values reported via the binding (incl. pagehide flush) + values buffered in-page
+  const key = (m) => `${m.navigationId}|${m.name}|${m.value}|${m.id}`;
+  const seen = new Set(reported.map(key));
+  data.wv = [...reported, ...data.inPage.filter((m) => !seen.has(key(m)))].sort((a, b) => a.t - b.t);
+  delete data.inPage;
   await ctx.close();
   return data;
 }

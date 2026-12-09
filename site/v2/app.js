@@ -15,11 +15,13 @@ window.__wv = [];
 window.__softnavs = [];
 const rec = (m) => {
   const r = {name: m.name, value: m.value, rating: m.rating, navigationType: m.navigationType,
-    navigationId: m.navigationId, navigationURL: m.navigationURL, id: m.id, t: performance.now()};
+    navigationId: m.navigationId, navigationURL: m.navigationURL, id: m.id, t: performance.now(),
+    entries: m.entries.length, firstEntryStart: m.entries[0] ? m.entries[0].startTime : null};
   window.__wv.push(r);
   if (window.__report) window.__report(r); // harness hook (Playwright exposeFunction); survives page hide
 };
-const opts = {reportAllChanges: true, reportSoftNavs: SN};
+// durationThreshold 16: observe the 20ms Filter handler (default 40 would yield web-vitals' 8ms placeholder)
+const opts = {reportAllChanges: true, reportSoftNavs: SN, durationThreshold: 16};
 onLCP(rec, opts); onCLS(rec, opts); onINP(rec, opts); onFCP(rec, opts); onTTFB(rec, opts);
 try {
   new PerformanceObserver((l) => l.getEntries().forEach((e) =>
