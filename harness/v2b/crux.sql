@@ -1,3 +1,5 @@
+-- SUPERSEDED by harness/v2c/crux.sql: the soft-nav share here is NOT normalized within the device
+-- (navigation_types_* are fractions across all devices). Kept for the record.
 -- V2(b): CrUX classic vs soft-nav-inclusive (_sn) p75, by share of soft navigations.
 -- Source: chrome-ux-report.materialized.device_summary. Parameters: @yyyymm (INT64), @device (STRING).
 -- bq query --use_legacy_sql=false --parameter=yyyymm:INT64:202611 --parameter=device:STRING:phone < crux.sql

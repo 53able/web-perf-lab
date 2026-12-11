@@ -1,3 +1,5 @@
+> **旧版（V2(c) で置き換え）**：この集計は、ソフトナビゲーション比率をデバイス内で正規化していません。`navigation_types_*` は全デバイス合計に対する割合なので、比率を低く見積もっています。現行の集計は `harness/v2c/crux.sql` と `results/v2c/` です。記録のために残しています。
+
 # V2(b) 結果：CrUX の従来値と、ソフトナビゲーション込み（`*_sn`）の p75 の比較
 
 データ: `chrome-ux-report.materialized.device_summary`、3指標とも従来値・`_sn` 値がそろうオリジンのみ。合格 = p75 で LCP ≤ 2500ms、INP ≤ 200ms、CLS ≤ 0.1。

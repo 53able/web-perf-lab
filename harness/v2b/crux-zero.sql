@@ -1,3 +1,5 @@
+-- SUPERSEDED by harness/v2c/crux.sql: the soft-nav share here is NOT normalized within the device
+-- (navigation_types_* are fractions across all devices). Kept for the record.
 -- V2(b) check: origins with no soft navs. Split NULL share vs exactly 0, and count unchanged p75.
 SELECT IF(navigation_types_sn_soft_navigate IS NULL, 'share NULL', 'share = 0') AS grp, COUNT(*) origins,
   ROUND(AVG(CAST(p75_lcp = p75_lcp_sn AS INT64))*100,1) lcp_same_pct,
